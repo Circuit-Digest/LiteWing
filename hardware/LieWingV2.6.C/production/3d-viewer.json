@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "board": {
+    "name": "LieWing V2.6.C",
+    "title": "LiteWing V2.6.C",
+    "brand": "LiteWing",
+    "revision": "V2.6.C",
+    "slug": "litewing-v2.6.c",
+    "eyebrow": "Semicon Lab · 3D Board Prototype",
+    "silkscreen": "SEMICON LAB / LiteWing V2.6.C",
+    "thickness": 1.6,
+    "substrate": "FR-4",
+    "sourceLabel": "Gerber + WRL / STEP"
+  },
+  "inputs": {
+    "pcb": "LieWingV2.6.C.kicad_pcb",
+    "gerberZip": "production/LieWingV2.6.C.zip"
+  },
+  "overrides": {
+    "U8": {
+      "model": "ESP32-S3-WROOM-1.wrl"
+    }
+  },
+  "materials": {
+    "LED1": { "lensColor": "#ff3b30" },
+    "LED2": { "lensColor": "#ff3b30" },
+    "LED3": { "lensColor": "#2f7bff" },
+    "LED4": { "lensColor": "#30d158" },
+    "LED5": { "lensColor": "#ff3b30" },
+    "LED6": { "lensColor": "#2f7bff" }
+  },
+  "expect": {
+    "components": 80,
+    "visible": 75,
+    "hidden": 5,
+    "active": 32,
+    "passive": 48,
+    "uniqueModels": 20,
+    "wrlModels": 15,
+    "stepModels": 5
+  },
+  "labels": {
+    "priority": {
+      "U8": 92, "J1": 90, "J2": 88, "SW1": 84, "IC1": 82, "U7": 78, "U6": 74, "U5": 76, "U2": 70, "U1": 68,
+      "SW2": 64, "SW3": 63, "J11": 62, "D1": 58,
+      "T1": 52, "T2": 51, "T3": 50, "T4": 49,
+      "LED1": 46, "LED2": 45, "LED3": 44, "LED4": 43, "LED5": 42, "LED6": 41,
+      "D2": 36, "D3": 35, "D4": 34, "D5": 33,
+      "J3": 28, "J4": 27, "J5": 26, "J6": 25
+    }
+  },
+  "notes": [
+    "**Hidden parts:** `J3`, `J4`, `J5`, `J6` (1×06 through-hole headers) and `J11` (bottom SMD 1×09 header) are hidden by default in KiCad. Their footprint pads are visible on the board, and they can be revealed with **Hidden** in the index or with `H`. The available 3D model for `J11` is a vertical through-hole header that does not match its horizontal SMD footprint or pad row — treat J11's 3D body as approximate. Selecting any hidden part (or turning it on from the index) reveals it automatically.",
+    "**J2 connector:** the `XH2.5_90.step` model sits on the two large round through-hole pads with its body over the silkscreen outline. The footprint also contains two slotted pads 4 mm away that are not occupied by the 3D model; they remain visible on the PCB."
+  ]
+}

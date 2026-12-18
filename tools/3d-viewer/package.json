@@ -1,0 +1,17 @@
+{
+  "name": "litewing-3d-viewer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline interactive 3D board viewer engine and build pipeline for LiteWing hardware versions",
+  "scripts": {
+    "build": "make build",
+    "test": "make test"
+  },
+  "license": "CC-BY-NC-SA-4.0",
+  "type": "commonjs",
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "occt-import-js": "^0.0.23",
+    "three": "^0.187.0"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "generatedBy": "tools/3d-viewer",
+  "board": {
+    "id": "LieWingV2.6.C",
+    "name": "LieWing V2.6.C",
+    "title": "LiteWing V2.6.C",
+    "brand": "LiteWing",
+    "revision": "V2.6.C",
+    "slug": "litewing-v2.6.c",
+    "eyebrow": "Semicon Lab · 3D Board Prototype",
+    "silkscreen": "SEMICON LAB / LiteWing V2.6.C",
+    "outlineLabel": "100 × 100 mm",
+    "thicknessLabel": "1.6 mm",
+    "substrate": "FR-4",
+    "sourceLabel": "Gerber + WRL / STEP",
+    "viewer": "index.html"
+  },
+  "stats": {
+    "components": 80,
+    "visible": 75,
+    "hidden": 5,
+    "active": 32,
+    "passive": 48,
+    "uniqueModels": 20,
+    "wrlModels": 15,
+    "stepModels": 5,
+    "hiddenRefs": [
+      "J3",
+      "J4",
+      "J5",
+      "J6",
+      "J11"
+    ]
+  },
+  "inputs": {
+    "pcb": "LieWingV2.6.C.kicad_pcb",
+    "gerberZip": "production/LieWingV2.6.C.zip",
+    "modelsDir": "packages3D",
+    "config": "production/3d-viewer.json",
+    "sha256": {
+      "pcb": "eb8dd22543a2d86750f4c2ed1be222a043ebf4ef6c0f4c224ed6ce4a85b6ef1d",
+      "gerberZip": "dd8f03c91f203a16bc9be87557b0f8684cac9384df9cfa6aa2b5bee7945c2157"
+    }
+  },
+  "models": {
+    "step:3x4x2mm - 2 Pad": "3x4x2mm - 2 Pad.stp",
+    "wrl:C_0603_1608Metric": "C_0603_1608Metric.wrl",
+    "wrl:C_0805_2012Metric": "C_0805_2012Metric.wrl",
+    "wrl:D_SMA": "D_SMA.wrl",
+    "wrl:D_SOD-123F": "D_SOD-123F.wrl",
+    "wrl:ESP32-S3-WROOM-1": "ESP32-S3-WROOM-1.wrl",
+    "wrl:LED_0603_1608Metric": "LED_0603_1608Metric.wrl",
+    "step:MPU-6050": "MPU-6050.stp",
+    "step:MST22D18G2_125": "MST22D18G2_125.step",
+    "wrl:PinHeader_1x06_P2.54mm_Vertical": "PinHeader_1x06_P2.54mm_Vertical.wrl",
+    "wrl:PinHeader_1x09_P2.54mm_Vertical_SMD_Pin1Left": "PinHeader_1x09_P2.54mm_Vertical_SMD_Pin1Left.wrl",
+    "wrl:R_0603_1608Metric": "R_0603_1608Metric.wrl",
+    "step:SI2302DS-T1": "SI2302DS-T1.stp",
+    "wrl:SO-8_3.9x4.9mm_P1.27mm": "SO-8_3.9x4.9mm_P1.27mm.wrl",
+    "wrl:SOT-23-5": "SOT-23-5.wrl",
+    "wrl:SOT-23": "SOT-23.wrl",
+    "wrl:SOT-363_SC-70-6": "SOT-363_SC-70-6.wrl",
+    "wrl:SSOP-10_3.9x4.9mm_P1.00mm": "SSOP-10_3.9x4.9mm_P1.00mm.wrl",
+    "wrl:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal": "USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal.wrl",
+    "step:XH2.5_90": "XH2.5_90.step"
+  },
+  "files": {
+    "index.html": {
+      "bytes": 253845,
+      "sha256": "b0c7f9da8176d316d1e9953bdff7dd536b298f05dffcd1f5dc269111e4cf39eb"
+    },
+    "app.js": {
+      "bytes": 802792,
+      "sha256": "f4d0fe5ea4077613e3e43846852ed5fc3f0a5606648f39c1bee0f7065bf386e0"
+    },
+    "data/board.js": {
+      "bytes": 68817,
+      "sha256": "17de8e9b99f0406a1caab2f4f0c8d4a84b37e48adc31178133044a120bb03085"
+    },
+    "data/models.js": {
+      "bytes": 1541662,
+      "sha256": "59e9a3b28116a357fde6b67ef0b7cfa786650dbea468651a7b0df377213db785"
+    },
+    "data/textures.js": {
+      "bytes": 6281597,
+      "sha256": "59cb91f85f453ce7e3d9706f52a22af8e05ce4e8ebe320fd182dbafe67abb46a"
+    }
+  }
+}

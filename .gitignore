@@ -1,0 +1,12 @@
+# Local caches and dependencies
+.cache/
+node_modules
+.venv
+venv
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# Test and capture artifacts
+tools/3d-viewer/test-shots/

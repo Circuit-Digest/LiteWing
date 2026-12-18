@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "board": {
+    "name": null,
+    "title": null,
+    "brand": null,
+    "revision": null,
+    "slug": null,
+    "eyebrow": "3D Board Prototype",
+    "silkscreen": null,
+    "thickness": 1.6,
+    "substrate": "FR-4",
+    "sourceLabel": "Gerber + WRL / STEP"
+  },
+  "inputs": {},
+  "models": {
+    "preferWrlSibling": true,
+    "wrlScale": 2.54,
+    "defaultWrlMaterial": {
+      "metalness": 0.1,
+      "roughness": 0.5
+    },
+    "wrlMaterialRules": [
+      { "match": "^PIN-01$", "metalness": 0.9, "roughness": 0.25 },
+      { "match": "^PIN", "metalness": 0.9, "roughness": 0.36 },
+      { "match": "^MET", "metalness": 0.95, "roughness": 0.34 },
+      { "match": "^BOARD", "metalness": 0.05, "roughness": 0.52 },
+      { "match": "^PLASTIC", "metalness": 0.0, "roughness": 0.34 },
+      { "match": "^CAP-CERAMIC-05$", "metalness": 0.0, "roughness": 0.5 },
+      { "match": "^CAP-CERAMIC", "metalness": 0.0, "roughness": 0.42 },
+      { "match": "^RES-SMD", "metalness": 0.0, "roughness": 0.5 },
+      { "match": "^IC-BODY", "metalness": 0.0, "roughness": 0.55 },
+      { "match": "^IC-LABEL", "metalness": 0.0, "roughness": 0.65 }
+    ],
+    "stepFallback": {
+      "processor": "single",
+      "axis": "z_up_to_y_up",
+      "material": "body",
+      "materials": {
+        "body": { "color": "#2b2d31", "metalness": 0.25, "roughness": 0.45 }
+      }
+    }
+  },
+  "stepModels": {
+    "MPU-6050": {
+      "processor": "mesh_index",
+      "axis": "raw",
+      "materials": {
+        "body": { "color": "#1d1d20", "metalness": 0.05, "roughness": 0.52 },
+        "pins": { "color": "#d2b97e", "metalness": 0.9, "roughness": 0.32 }
+      },
+      "bodyMaterial": "body",
+      "otherMaterial": "pins",
+      "bodyMeshIndices": [25]
+    },
+    "XH2.5_90": {
+      "processor": "xh_connector",
+      "axis": "z_up_to_y_up",
+      "materials": {
+        "housing": { "color": "#e6dcc2", "metalness": 0.0, "roughness": 0.42 },
+        "pins": { "color": "#d9c48a", "metalness": 0.9, "roughness": 0.30 },
+        "mark": { "color": "#6f6752", "metalness": 0.1, "roughness": 0.6 }
+      },
+      "housingMaterial": "housing",
+      "pinMaterial": "pins",
+      "markMaterial": "mark",
+      "params": {
+        "pinBandX": [0.70, 1.45],
+        "legMaxY": 1.05,
+        "bladeYRange": [1.15, 6.1],
+        "bladeZRange": [1.25, 2.1]
+      }
+    },
+    "SI2302DS-T1": {
+      "processor": "mesh_name",
+      "axis": "z_up_to_y_up",
+      "materials": {
+        "body": { "color": "#222224", "metalness": 0.05, "roughness": 0.5 },
+        "pins": { "color": "#c9c9c4", "metalness": 0.9, "roughness": 0.3 }
+      },
+      "materialRules": [
+        { "match": "^Body$", "material": "body" }
+      ],
+      "defaultMaterial": "pins"
+    },
+    "MST22D18G2_125": {
+      "processor": "single",
+      "axis": "z_up_to_y_up",
+      "material": "body",
+      "materials": {
+        "body": { "color": "#2b2d31", "metalness": 0.35, "roughness": 0.45 }
+      }
+    },
+    "3x4x2mm - 2 Pad": {
+      "processor": "single",
+      "axis": "z_up_to_y_up",
+      "material": "body",
+      "materials": {
+        "body": { "color": "#2a2c30", "metalness": 0.3, "roughness": 0.45 }
+      }
+    }
+  },
+  "lens": {
+    "byValue": [
+      { "match": "red", "color": "#ff3b30" },
+      { "match": "blue", "color": "#2f7bff" },
+      { "match": "green", "color": "#30d158" }
+    ]
+  },
+  "materials": {},
+  "overrides": {},
+  "extras": [],
+  "expect": {},
+  "labels": {
+    "priority": {},
+    "passivePattern": "^(R|C)\\d+$"
+  },
+  "notes": [],
+  "textures": {
+    "resolution": 4096,
+    "marginMm": 0.75,
+    "normalStrength": 5.5,
+    "colors": {
+      "base": "#0c0f0b",
+      "copper": "#1d2218",
+      "gold": "#c9a54f",
+      "rim": "#2c271b",
+      "silkscreen": "#e9e6dc",
+      "hole": "#040404"
+    }
+  }
+}

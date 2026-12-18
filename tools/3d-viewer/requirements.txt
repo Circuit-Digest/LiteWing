@@ -1,0 +1,5 @@
+# Python build dependencies (pinned for reproducible texture generation)
+gerbonara==1.6.3
+cairosvg==2.9.1
+numpy==2.5.5
+pillow==13.0.0

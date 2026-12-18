@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>LiteWing — 3D Board Viewers</title>
+<style>
+:root {
+  --bg: #060908;
+  --panel: rgba(13, 18, 16, 0.86);
+  --hairline: rgba(232, 226, 204, 0.12);
+  --hairline-strong: rgba(232, 226, 204, 0.22);
+  --gold: #d8b25a;
+  --gold-bright: #f3d58c;
+  --text: #edf0e6;
+  --muted: #909b91;
+  --faint: #5f6a62;
+  --font: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --mono: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; }
+body {
+  background:
+    radial-gradient(1000px 700px at 50% 0%, #12201a 0%, #080d0b 48%, #050807 100%);
+  color: var(--text);
+  font-family: var(--font);
+  -webkit-font-smoothing: antialiased;
+  padding: 48px 24px 64px;
+}
+.wrap { max-width: 1080px; margin: 0 auto; }
+header { margin-bottom: 34px; }
+.eyebrow {
+  font-size: 11px; font-weight: 650; letter-spacing: 0.2em; text-transform: uppercase;
+  color: var(--gold); margin-bottom: 10px;
+}
+h1 { margin: 0; font-size: clamp(28px, 4vw, 42px); letter-spacing: -0.035em; font-weight: 650; }
+.sub { margin: 12px 0 0; max-width: 720px; color: var(--muted); font-size: 15px; line-height: 1.6; }
+.sub code { color: var(--gold-bright); font-family: var(--mono); font-size: 0.9em; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+.card {
+  display: flex; flex-direction: column; gap: 14px;
+  padding: 20px; border-radius: 16px; border: 1px solid var(--hairline);
+  background: var(--panel); box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  text-decoration: none; color: inherit;
+  transition: border-color 0.16s, transform 0.16s, background 0.16s;
+}
+.card:hover { border-color: rgba(216, 178, 90, 0.5); transform: translateY(-2px); background: rgba(17, 23, 20, 0.94); }
+.card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+.card h2 { margin: 0; font-size: 20px; letter-spacing: -0.02em; font-weight: 620; }
+.card .slug { margin-top: 4px; color: var(--faint); font: 500 11px/1.3 var(--mono); }
+.open {
+  flex: none; padding: 7px 10px; border-radius: 8px;
+  border: 1px solid rgba(216, 178, 90, 0.4);
+  background: rgba(216, 178, 90, 0.13); color: var(--gold-bright);
+  font: 620 11px/1 var(--font); white-space: nowrap;
+}
+.facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.fact { padding-top: 10px; border-top: 1px solid var(--hairline); }
+.fact b { display: block; font-size: 13px; font-weight: 600; color: var(--text); }
+.fact span {
+  display: block; margin-top: 5px; font-size: 9px; font-weight: 650; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--faint);
+}
+.meta { display: flex; flex-wrap: wrap; gap: 6px 14px; color: var(--muted); font-size: 11.5px; line-height: 1.4; }
+.meta b { color: #cad2c8; font-weight: 560; }
+.empty { padding: 32px; border-radius: 16px; border: 1px dashed var(--hairline-strong); color: var(--muted); }
+footer {
+  margin-top: 34px; padding-top: 18px; border-top: 1px solid var(--hairline);
+  display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+  color: var(--faint); font-size: 11.5px; line-height: 1.6;
+}
+footer code { color: var(--muted); font-family: var(--mono); }
+a.inline { color: var(--gold-bright); text-decoration: none; }
+a.inline:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">LiteWing Open Hardware</div>
+    <h1>3D Board Viewers</h1>
+    <p class="sub">Self-contained, double-clickable 3D snapshots of LiteWing hardware versions.
+      Each viewer opens offline from <code>file://</code>; rebuild any board with
+      <code>make build BOARD=&lt;folder&gt;</code> from <code>tools/3d-viewer</code>.</p>
+  </header>
+  <main class="grid">
+{{CARDS}}
+  </main>
+  <footer>
+    <span>Generated catalog · <span id="board-count">{{COUNT}}</span> built board version(s)</span>
+    <span><a class="inline" href="../tools/3d-viewer/README.md">Viewer engine &amp; build docs</a></span>
+  </footer>
+</div>
+</body>
+</html>
